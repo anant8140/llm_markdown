@@ -370,6 +370,11 @@ a tap or `skipAnimation()` shows everything. Turning the voice off in the
 middle (`null`) reveals the rest as usual. `controller.reset()` clears the
 reply, cached blocks included, if it is pulled while being spoken.
 
+The spoken position belongs to your app, so `reset()` doesn't touch it.
+When a reply is pulled or a new one starts, stop the voice and set
+`spoken.value = 0`; otherwise the next reply shows up to the old position
+at once.
+
 ### Your own syntax
 
 Any `package:markdown` syntax can be added, and any element drawn your way:
