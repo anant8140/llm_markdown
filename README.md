@@ -567,6 +567,9 @@ Mac Studio in profile mode:
 | `MarkdownBody` with the whole text per chunk | 6.01 ms | 12.53 ms | 16.1 ms |
 
 Phones are slower, so expect both columns to be several times higher there.
+Chunks that arrive within one frame are drawn once. On slow phones,
+`updateInterval: Duration(milliseconds: 50)` rebuilds at most every 50 ms
+instead of every frame.
 To run it yourself: `flutter run --profile -t lib/benchmark.dart` in
 `example/`.
 
