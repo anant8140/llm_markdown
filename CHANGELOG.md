@@ -1,3 +1,9 @@
+## 0.7.2
+
+* Package description and README intro name the chat services it is used
+  with. README: `revealLimit` reset when a reply is pulled, and
+  `updateInterval` for slow phones. No code changes.
+
 ## 0.7.1
 
 * `StreamingMarkdown.revealLimit`: for replies that are also read aloud,

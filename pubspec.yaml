@@ -1,8 +1,9 @@
 name: llm_markdown
 description: >-
-  Markdown widget for streaming LLM chat replies. Parses only new text, closes
-  half-typed syntax, highlights code and follows the scroll.
-version: 0.7.1
+  Streaming Markdown widget for AI chat apps (ChatGPT, Gemini, Claude, Ollama).
+  Renders LLM replies as they arrive: closes half-typed syntax, highlights code,
+  follows the scroll.
+version: 0.7.2
 repository: https://github.com/anant8140/llm_markdown
 issue_tracker: https://github.com/anant8140/llm_markdown/issues
 screenshots:

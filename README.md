@@ -6,7 +6,8 @@
 [![CI](https://github.com/anant8140/llm_markdown/actions/workflows/ci.yml/badge.svg)](https://github.com/anant8140/llm_markdown/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Markdown widget for chat apps that stream replies from an LLM.
+Streaming Markdown widget for Flutter chat apps that show AI replies from
+ChatGPT, Gemini, Claude, Ollama or any other LLM, as the text arrives.
 
 **[Try the live demo in your browser](https://anant8140.github.io/llm_markdown/)**
 
